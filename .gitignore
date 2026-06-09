@@ -1,0 +1,35 @@
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Frontend
+node_modules/
+dist/
+.env.*
+.husky/
+
+# Backend
+target/
+logs/
+
+# IDE Configuration
+.vscode/
+.idea/
+
+# Other files and folders
+.settings/
+out/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+
+drawiox-backend/src/main/resources/application-devCom.yml
